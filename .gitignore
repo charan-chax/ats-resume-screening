@@ -1,20 +1,18 @@
 
-# Private database configuration
+# Database credentials
 /config/database.php
 
-# Uploaded candidate resumes
+# Candidate resume files
 /uploads/resumes/*
 !/uploads/resumes/.htaccess
 
 # Composer dependencies
 /vendor/
 
-# Temporary OCR files
+# Temporary files
 /tmp/
 
-# Windows files
+# Editor and Windows files
+.vscode/
 Thumbs.db
 .DS_Store
-
-# Editor files
-.vscode/
